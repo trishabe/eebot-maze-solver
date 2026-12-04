@@ -9,7 +9,7 @@ Developed an embedded robot capable of navigating and solving a maze using photo
 - **Obstacle Detection:** Uses front and rear bumper sensors to detect obstacles and dead ends.
 - **Route Tracking:** Records explored paths and uses stored route information to retrace the correct path.
 
-## Technologies
+## Tools and Technologies
 - C / Assembly
 - CodeWarrior IDE
 - MC9S12C32 Microcontroller
