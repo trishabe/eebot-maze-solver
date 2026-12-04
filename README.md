@@ -27,6 +27,7 @@ Developed an embedded robot capable of navigating and solving a maze using photo
 ## Contributors
 
 Trisha Benedict
+
 Emily Lam
 
 ## Notes
