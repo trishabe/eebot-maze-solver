@@ -16,13 +16,18 @@ Developed an embedded robot capable of navigating and solving a maze using photo
 - Photoresistor Sensors
 - Embedded Systems
 
-## My Contributions
+## Contributions
 - Developed and debugged the robot's navigation algorithm.
 - Implemented sensor-based line detection and intersection handling.
 - Integrated bumper detection and route-tracking functionality.
 - Calibrated sensor thresholds and tested navigation across different maze configurations.
 
 ## Demo
+
+## Contributors
+
+Trisha Benedict
+Emily Lam
 
 ## Notes
 Academic team project developed as part of a Microprocessor Systems course at Toronto Metropolitan University.
